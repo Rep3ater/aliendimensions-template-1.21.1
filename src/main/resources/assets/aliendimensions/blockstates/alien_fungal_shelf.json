@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "aliendimensions:block/alien_fungal_shelf"
+    },
+    "facing=east": {
+      "model": "aliendimensions:block/alien_fungal_shelf",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "aliendimensions:block/alien_fungal_shelf",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "aliendimensions:block/alien_fungal_shelf",
+      "y": 270
+    }
+  }
+}

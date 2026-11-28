@@ -1,0 +1,104 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "cap": "aliendimensions:block/mycelial_pod_cap",
+    "stem": "aliendimensions:block/mycelial_pod_stem",
+    "glow": "aliendimensions:block/alien_bulb",
+    "particle": "aliendimensions:block/mycelial_pod_cap"
+  },
+  "elements": [
+    {
+      "from": [6.5, 0, 6.5],
+      "to": [9.5, 9, 9.5],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#stem", "tintindex": 0 },
+        "up": { "texture": "#stem", "tintindex": 0 },
+        "north": { "texture": "#stem", "tintindex": 0 },
+        "south": { "texture": "#stem", "tintindex": 0 },
+        "west": { "texture": "#stem", "tintindex": 0 },
+        "east": { "texture": "#stem", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [3.5, 8.5, 3.5],
+      "to": [12.5, 12.5, 12.5],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#glow", "tintindex": 1 },
+        "up": { "texture": "#cap", "tintindex": 0 },
+        "north": { "texture": "#cap", "tintindex": 0 },
+        "south": { "texture": "#cap", "tintindex": 0 },
+        "west": { "texture": "#cap", "tintindex": 0 },
+        "east": { "texture": "#cap", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [5, 12.5, 5],
+      "to": [11, 14, 11],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#cap", "tintindex": 0 },
+        "up": { "texture": "#cap", "tintindex": 0 },
+        "north": { "texture": "#cap", "tintindex": 0 },
+        "south": { "texture": "#cap", "tintindex": 0 },
+        "west": { "texture": "#cap", "tintindex": 0 },
+        "east": { "texture": "#cap", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [2, 0, 9.5],
+      "to": [4.5, 5.5, 12],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#stem", "tintindex": 0 },
+        "up": { "texture": "#stem", "tintindex": 0 },
+        "north": { "texture": "#stem", "tintindex": 0 },
+        "south": { "texture": "#stem", "tintindex": 0 },
+        "west": { "texture": "#stem", "tintindex": 0 },
+        "east": { "texture": "#stem", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [0.5, 5, 8],
+      "to": [6, 8, 13.5],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#glow", "tintindex": 1 },
+        "up": { "texture": "#cap", "tintindex": 0 },
+        "north": { "texture": "#cap", "tintindex": 0 },
+        "south": { "texture": "#cap", "tintindex": 0 },
+        "west": { "texture": "#cap", "tintindex": 0 },
+        "east": { "texture": "#cap", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [11, 0, 3],
+      "to": [13, 4.5, 5],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#stem", "tintindex": 0 },
+        "up": { "texture": "#stem", "tintindex": 0 },
+        "north": { "texture": "#stem", "tintindex": 0 },
+        "south": { "texture": "#stem", "tintindex": 0 },
+        "west": { "texture": "#stem", "tintindex": 0 },
+        "east": { "texture": "#stem", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [9.5, 4, 1.5],
+      "to": [14.5, 6.8, 6.5],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#glow", "tintindex": 1 },
+        "up": { "texture": "#cap", "tintindex": 0 },
+        "north": { "texture": "#cap", "tintindex": 0 },
+        "south": { "texture": "#cap", "tintindex": 0 },
+        "west": { "texture": "#cap", "tintindex": 0 },
+        "east": { "texture": "#cap", "tintindex": 0 }
+      }
+    }
+  ]
+}

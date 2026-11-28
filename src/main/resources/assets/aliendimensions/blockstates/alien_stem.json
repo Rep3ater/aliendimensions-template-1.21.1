@@ -1,0 +1,16 @@
+{
+  "multipart": [
+    {
+      "when": { "axis": "y" },
+      "apply": { "model": "aliendimensions:block/alien_stem" }
+    },
+    {
+      "when": { "axis": "x" },
+      "apply": { "model": "aliendimensions:block/alien_stem", "x": 90, "y": 90 }
+    },
+    {
+      "when": { "axis": "z" },
+      "apply": { "model": "aliendimensions:block/alien_stem", "x": 90 }
+    }
+  ]
+}

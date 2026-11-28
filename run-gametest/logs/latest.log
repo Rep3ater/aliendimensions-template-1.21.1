@@ -1,0 +1,57 @@
+[27Nov2026 22:39:49.661] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserverdev, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.268, --fml.neoFormVersion, 20240808.144430]
+[27Nov2026 22:39:49.671] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.11+10-LTS
+[27Nov2026 22:39:49.674] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.11 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[27Nov2026 22:39:49.829] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserverdev
+[27Nov2026 22:39:49.913] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/gusta/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%2394!/ Service=ModLauncher Env=SERVER
+[27Nov2026 22:39:50.495] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[27Nov2026 22:39:50.496] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Alien_dimensions 1.0.0 (aliendimensions)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.268 (neoforge)
+[27Nov2026 22:39:52.126] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserverdev' with arguments [--gameDir, .]
+[27Nov2026 22:39:54.046] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[27Nov2026 22:40:01.995] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[27Nov2026 22:40:01.997] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[27Nov2026 22:40:02.000] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[27Nov2026 22:40:02.001] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[27Nov2026 22:40:02.004] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[27Nov2026 22:40:02.119] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1
+[27Nov2026 22:40:02.193] [modloading-worker-0/INFO] [com.alien.dimension.Aliendimensions/]: Alien Dimensions initialized [Minepathy compat=false, PixelGore compat=false].
+[27Nov2026 22:40:02.863] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[27Nov2026 22:40:03.094] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Mods%20developer/aliendimensions-template-1.21.1/build/moddev/artifacts/neoforge-21.1.268.jar%23125!/assets/.mcassetsroot' uses unexpected schema
+[27Nov2026 22:40:03.095] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Mods%20developer/aliendimensions-template-1.21.1/build/moddev/artifacts/neoforge-21.1.268.jar%23125!/data/.mcassetsroot' uses unexpected schema
+[27Nov2026 22:40:03.103] [main/INFO] [net.neoforged.neoforge.gametest.GameTestHooks/]: Enabled Gametest Namespaces: [aliendimensions]
+[27Nov2026 22:40:04.666] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1294 recipes
+[27Nov2026 22:40:04.883] [main/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1400 advancements
+[27Nov2026 22:40:05.765] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[27Nov2026 22:40:05.826] [worldgen/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[27Nov2026 22:40:05.945] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 180 ms
+[27Nov2026 22:40:05.963] [Server thread/INFO] [net.minecraft.gametest.framework.GameTestServer/]: Started game test server
+[27Nov2026 22:40:05.983] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[27Nov2026 22:40:06.057] [Server thread/INFO] [net.minecraft.gametest.framework.GameTestServer/]: 13 tests are now running at position -12565556, -59, 14274848!
+[27Nov2026 22:40:06.634] [Server thread/INFO] [net.minecraft.gametest.framework.GameTestRunner/]: Running test batch 'defaultBatch:0' (13 tests)...
+[27Nov2026 22:40:06.768] [Server thread/INFO] [net.minecraft.gametest.framework.GameTestServer/]: [             ]
+[27Nov2026 22:40:07.084] [Server thread/INFO] [com.alien.dimension.Aliendimensions/]: Synthesized alien dimension 'aliendimensions:dim_53120ba5d3' (Hyperion-4 Drift) [B-Class Blue Giant | Archipelago Atolls | 1.17G]
+[27Nov2026 22:40:07.233] [Server thread/INFO] [net.minecraft.gametest.framework.GameTestServer/]: [__+++++_     ]
+[27Nov2026 22:40:07.348] [Server thread/INFO] [net.minecraft.gametest.framework.GameTestServer/]: [+_+++++++++++]
+[27Nov2026 22:40:07.376] [Server thread/INFO] [net.minecraft.gametest.framework.GameTestServer/]: [+_+++++++++++]
+[27Nov2026 22:40:07.399] [Server thread/INFO] [net.minecraft.gametest.framework.GameTestServer/]: [+++++++++++++]
+[27Nov2026 22:40:07.399] [Server thread/INFO] [net.minecraft.gametest.framework.GameTestServer/]: ========= 13 GAME TESTS COMPLETE IN 1.341 s ======================
+[27Nov2026 22:40:07.400] [Server thread/INFO] [net.minecraft.gametest.framework.GameTestServer/]: All 13 required tests passed :)
+[27Nov2026 22:40:07.400] [Server thread/INFO] [net.minecraft.gametest.framework.GameTestServer/]: ====================================================
+[27Nov2026 22:40:07.414] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[27Nov2026 22:40:07.415] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[27Nov2026 22:40:07.415] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[27Nov2026 22:40:07.967] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:overworld
+[27Nov2026 22:40:08.394] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_nether
+[27Nov2026 22:40:08.402] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_end
+[27Nov2026 22:40:08.411] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test Level]'/aliendimensions:dim_53120ba5d3
+[27Nov2026 22:40:08.442] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[27Nov2026 22:40:08.442] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[27Nov2026 22:40:08.442] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[27Nov2026 22:40:08.442] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (dim_53120ba5d3): All chunks are saved
+[27Nov2026 22:40:08.442] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[27Nov2026 22:40:08.484] [Server thread/INFO] [net.minecraft.gametest.framework.GameTestServer/]: Game test server shutting down

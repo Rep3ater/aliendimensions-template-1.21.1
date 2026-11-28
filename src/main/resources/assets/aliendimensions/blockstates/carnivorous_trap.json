@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "stage=open": {
+      "model": "aliendimensions:block/carnivorous_trap_open"
+    },
+    "stage=closed": {
+      "model": "aliendimensions:block/carnivorous_trap_closed"
+    },
+    "stage=digesting": {
+      "model": "aliendimensions:block/carnivorous_trap_digesting"
+    }
+  }
+}

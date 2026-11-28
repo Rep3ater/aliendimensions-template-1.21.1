@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "aliendimensions:block/alien_bone_fossil_top",
+    "side": "aliendimensions:block/alien_bone_fossil"
+  }
+}

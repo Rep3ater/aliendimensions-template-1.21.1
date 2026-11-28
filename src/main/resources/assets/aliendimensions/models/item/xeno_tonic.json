@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "aliendimensions:item/xeno_tonic_liquid",
+    "layer1": "aliendimensions:item/xeno_tonic_bottle"
+  }
+}

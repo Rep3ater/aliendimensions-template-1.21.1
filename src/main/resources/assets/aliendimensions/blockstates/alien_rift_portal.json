@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "aliendimensions:block/alien_rift_portal_ns"
+    },
+    "axis=z": {
+      "model": "aliendimensions:block/alien_rift_portal_ew"
+    }
+  }
+}

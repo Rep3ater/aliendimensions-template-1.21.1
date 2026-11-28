@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "aliendimensions:block/alien_crystal_block"
+      }
+    }
+  ]
+}

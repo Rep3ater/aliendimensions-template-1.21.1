@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_top",
+  "textures": {
+    "top": "aliendimensions:block/thermal_vent_top",
+    "side": "aliendimensions:block/thermal_vent"
+  }
+}

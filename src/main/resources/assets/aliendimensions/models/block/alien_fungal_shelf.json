@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "cap": "aliendimensions:block/mycelial_pod_cap",
+    "glow": "aliendimensions:block/alien_bulb",
+    "particle": "aliendimensions:block/mycelial_pod_cap"
+  },
+  "elements": [
+    {
+      "from": [2, 9, 9],
+      "to": [14, 12, 16],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#glow", "tintindex": 1 },
+        "up": { "texture": "#cap", "tintindex": 0 },
+        "north": { "texture": "#cap", "tintindex": 0 },
+        "south": { "texture": "#cap", "tintindex": 0 },
+        "west": { "texture": "#cap", "tintindex": 0 },
+        "east": { "texture": "#cap", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [4, 4, 11],
+      "to": [12, 6.5, 16],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#glow", "tintindex": 1 },
+        "up": { "texture": "#cap", "tintindex": 0 },
+        "north": { "texture": "#cap", "tintindex": 0 },
+        "south": { "texture": "#cap", "tintindex": 0 },
+        "west": { "texture": "#cap", "tintindex": 0 },
+        "east": { "texture": "#cap", "tintindex": 0 }
+      }
+    }
+  ]
+}

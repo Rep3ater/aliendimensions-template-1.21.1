@@ -1,0 +1,68 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "outer": "aliendimensions:block/carnivorous_trap_outer",
+    "inner": "aliendimensions:block/carnivorous_trap_inner",
+    "lure": "aliendimensions:block/alien_bulb",
+    "teeth": "aliendimensions:block/carnivorous_teeth",
+    "particle": "aliendimensions:block/carnivorous_trap_outer"
+  },
+  "elements": [
+    {
+      "from": [5, 0, 5],
+      "to": [11, 5, 11],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#outer", "tintindex": 0 },
+        "up": { "texture": "#outer", "tintindex": 0 },
+        "north": { "texture": "#outer", "tintindex": 0 },
+        "south": { "texture": "#outer", "tintindex": 0 },
+        "west": { "texture": "#outer", "tintindex": 0 },
+        "east": { "texture": "#outer", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [3, 4, 2],
+      "to": [6.5, 12.5, 14],
+      "shade": false,
+      "rotation": { "origin": [6.5, 5, 8], "axis": "z", "angle": 22.5 },
+      "faces": {
+        "west": { "texture": "#outer", "tintindex": 0 },
+        "east": { "texture": "#inner" },
+        "north": { "texture": "#outer", "tintindex": 0 },
+        "south": { "texture": "#outer", "tintindex": 0 },
+        "up": { "texture": "#teeth", "tintindex": 0 },
+        "down": { "texture": "#outer", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [9.5, 4, 2],
+      "to": [13, 12.5, 14],
+      "shade": false,
+      "rotation": { "origin": [9.5, 5, 8], "axis": "z", "angle": -22.5 },
+      "faces": {
+        "east": { "texture": "#outer", "tintindex": 0 },
+        "west": { "texture": "#inner" },
+        "north": { "texture": "#outer", "tintindex": 0 },
+        "south": { "texture": "#outer", "tintindex": 0 },
+        "up": { "texture": "#teeth", "tintindex": 0 },
+        "down": { "texture": "#outer", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [6.5, 4.5, 6.5],
+      "to": [9.5, 8.5, 9.5],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#lure", "tintindex": 1 },
+        "up": { "texture": "#lure", "tintindex": 1 },
+        "north": { "texture": "#lure", "tintindex": 1 },
+        "south": { "texture": "#lure", "tintindex": 1 },
+        "west": { "texture": "#lure", "tintindex": 1 },
+        "east": { "texture": "#lure", "tintindex": 1 }
+      }
+    }
+  ]
+}

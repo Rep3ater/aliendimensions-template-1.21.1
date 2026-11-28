@@ -1,0 +1,40 @@
+{
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "cross": "aliendimensions:block/alien_frond",
+    "particle": "aliendimensions:block/alien_frond"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 8],
+      "to": [16, 15.5, 8.01],
+      "shade": false,
+      "rotation": { "origin": [8, 8, 8], "axis": "y", "angle": 45 },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#cross", "tintindex": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#cross", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [0, 0, 8],
+      "to": [16, 15.5, 8.01],
+      "shade": false,
+      "rotation": { "origin": [8, 8, 8], "axis": "y", "angle": -45 },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#cross", "tintindex": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#cross", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [1, 0, 5.5],
+      "to": [15, 15, 5.51],
+      "shade": false,
+      "rotation": { "origin": [8, 8, 5.5], "axis": "y", "angle": 22.5 },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#cross", "tintindex": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#cross", "tintindex": 0 }
+      }
+    }
+  ]
+}

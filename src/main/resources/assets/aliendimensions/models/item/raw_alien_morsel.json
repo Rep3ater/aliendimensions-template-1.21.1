@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "aliendimensions:item/raw_alien_morsel"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "aliendimensions:block/alien_bone_fossil",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "aliendimensions:block/alien_bone_fossil"
+    },
+    "axis=z": {
+      "model": "aliendimensions:block/alien_bone_fossil",
+      "x": 90
+    }
+  }
+}

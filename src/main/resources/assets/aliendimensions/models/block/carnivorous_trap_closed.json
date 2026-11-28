@@ -1,0 +1,64 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "outer": "aliendimensions:block/carnivorous_trap_outer",
+    "teeth": "aliendimensions:block/carnivorous_teeth",
+    "particle": "aliendimensions:block/carnivorous_trap_outer"
+  },
+  "elements": [
+    {
+      "from": [5, 0, 5],
+      "to": [11, 5, 11],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#outer", "tintindex": 0 },
+        "up": { "texture": "#outer", "tintindex": 0 },
+        "north": { "texture": "#outer", "tintindex": 0 },
+        "south": { "texture": "#outer", "tintindex": 0 },
+        "west": { "texture": "#outer", "tintindex": 0 },
+        "east": { "texture": "#outer", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [3, 4, 2],
+      "to": [8, 14, 14],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#outer", "tintindex": 0 },
+        "up": { "texture": "#outer", "tintindex": 0 },
+        "north": { "texture": "#outer", "tintindex": 0 },
+        "south": { "texture": "#outer", "tintindex": 0 },
+        "west": { "texture": "#outer", "tintindex": 0 },
+        "east": { "texture": "#outer", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [8, 4, 2],
+      "to": [13, 14, 14],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#outer", "tintindex": 0 },
+        "up": { "texture": "#outer", "tintindex": 0 },
+        "north": { "texture": "#outer", "tintindex": 0 },
+        "south": { "texture": "#outer", "tintindex": 0 },
+        "west": { "texture": "#outer", "tintindex": 0 },
+        "east": { "texture": "#outer", "tintindex": 0 }
+      }
+    },
+    {
+      "from": [7, 13, 2],
+      "to": [9, 15, 14],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#teeth", "tintindex": 0 },
+        "up": { "texture": "#teeth", "tintindex": 0 },
+        "north": { "texture": "#teeth", "tintindex": 0 },
+        "south": { "texture": "#teeth", "tintindex": 0 },
+        "west": { "texture": "#teeth", "tintindex": 0 },
+        "east": { "texture": "#teeth", "tintindex": 0 }
+      }
+    }
+  ]
+}
