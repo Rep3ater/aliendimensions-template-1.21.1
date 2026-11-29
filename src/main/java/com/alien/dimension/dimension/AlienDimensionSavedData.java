@@ -48,6 +48,15 @@ public class AlienDimensionSavedData extends SavedData {
         setDirty();
     }
 
+    public boolean removeProfile(ResourceLocation dimId) {
+        boolean removed = profiles.remove(dimId) != null;
+        overworldReturnPositions.remove(dimId);
+        if (removed) {
+            setDirty();
+        }
+        return removed;
+    }
+
     @Nullable
     public AlienDimensionProfile getProfile(ResourceLocation dimId) {
         return profiles.get(dimId);

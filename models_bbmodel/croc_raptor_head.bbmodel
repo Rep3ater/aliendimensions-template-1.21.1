@@ -1,0 +1,292 @@
+{
+  "meta": {
+    "format_version": "5.0",
+    "model_format": "modded_entity",
+    "box_uv": true
+  },
+  "name": "Croc Raptor Head",
+  "model_identifier": "croc_raptor_head",
+  "modded_entity_entity_class": "",
+  "modded_entity_version": "1.21.1",
+  "modded_entity_flip_y": true,
+  "visible_box": [
+    2,
+    2,
+    0
+  ],
+  "resolution": {
+    "width": 64,
+    "height": 64
+  },
+  "elements": [
+    {
+      "name": "cranium_wedge",
+      "box_uv": true,
+      "render_order": "default",
+      "locked": false,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        -3,
+        14,
+        -3
+      ],
+      "to": [
+        3,
+        19,
+        3
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        16,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ],
+      "type": "cube",
+      "uuid": "8a1c05e3-be2e-4850-ab27-8a3fa7980461"
+    },
+    {
+      "name": "shearing_snout",
+      "box_uv": true,
+      "render_order": "default",
+      "locked": false,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        -2.5,
+        15,
+        -10
+      ],
+      "to": [
+        2.5,
+        18,
+        -3
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        16,
+        -3
+      ],
+      "uv_offset": [
+        24,
+        0
+      ],
+      "type": "cube",
+      "uuid": "7e4c3719-7706-4ff4-b909-953dfbb7852a"
+    },
+    {
+      "name": "lower_snapping_jaw",
+      "box_uv": true,
+      "render_order": "default",
+      "locked": false,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        -2.5,
+        13,
+        -10
+      ],
+      "to": [
+        2.5,
+        15,
+        -3
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        14,
+        -3
+      ],
+      "uv_offset": [
+        0,
+        22
+      ],
+      "type": "cube",
+      "uuid": "7733e090-6dba-4ccc-b879-d97155a7023f"
+    },
+    {
+      "name": "dorsal_crest",
+      "box_uv": true,
+      "render_order": "default",
+      "locked": false,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        -0.5,
+        18,
+        -2
+      ],
+      "to": [
+        0.5,
+        24,
+        4
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        19,
+        0
+      ],
+      "uv_offset": [
+        0,
+        44
+      ],
+      "type": "cube",
+      "uuid": "ec7149fa-bdd6-429b-903f-52a6dc9545ae",
+      "rotation": [
+        -18,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "fang_left",
+      "box_uv": true,
+      "render_order": "default",
+      "locked": false,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        2.1,
+        12,
+        -8
+      ],
+      "to": [
+        2.6,
+        15,
+        -6.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        2.3,
+        13.5,
+        -7
+      ],
+      "uv_offset": [
+        44,
+        22
+      ],
+      "type": "cube",
+      "uuid": "43c6220f-193e-42da-9754-a87aaddb8652"
+    },
+    {
+      "name": "fang_right",
+      "box_uv": true,
+      "render_order": "default",
+      "locked": false,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        -2.6,
+        12,
+        -8
+      ],
+      "to": [
+        -2.1,
+        15,
+        -6.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -2.3,
+        13.5,
+        -7
+      ],
+      "uv_offset": [
+        44,
+        22
+      ],
+      "type": "cube",
+      "uuid": "912351eb-7447-4530-b39e-c4ca619fbb52",
+      "mirror_uv": true
+    }
+  ],
+  "groups": [
+    {
+      "name": "head_croc_raptor",
+      "uuid": "9dedfd08-f4fa-49f9-a916-ae7b1b7e6ac6",
+      "export": true,
+      "isOpen": true,
+      "origin": [
+        0,
+        16,
+        0
+      ],
+      "children": [
+        "8a1c05e3-be2e-4850-ab27-8a3fa7980461",
+        "7e4c3719-7706-4ff4-b909-953dfbb7852a",
+        "7733e090-6dba-4ccc-b879-d97155a7023f",
+        "ec7149fa-bdd6-429b-903f-52a6dc9545ae",
+        "43c6220f-193e-42da-9754-a87aaddb8652",
+        "912351eb-7447-4530-b39e-c4ca619fbb52"
+      ]
+    }
+  ],
+  "outliner": [
+    {
+      "name": "head_croc_raptor",
+      "uuid": "9dedfd08-f4fa-49f9-a916-ae7b1b7e6ac6",
+      "export": true,
+      "isOpen": true,
+      "origin": [
+        0,
+        16,
+        0
+      ],
+      "children": [
+        "8a1c05e3-be2e-4850-ab27-8a3fa7980461",
+        "7e4c3719-7706-4ff4-b909-953dfbb7852a",
+        "7733e090-6dba-4ccc-b879-d97155a7023f",
+        "ec7149fa-bdd6-429b-903f-52a6dc9545ae",
+        "43c6220f-193e-42da-9754-a87aaddb8652",
+        "912351eb-7447-4530-b39e-c4ca619fbb52"
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "name": "croc_raptor_tex",
+      "path": "",
+      "folder": "entity",
+      "namespace": "aliendimensions",
+      "id": "0",
+      "group": "",
+      "scope": 0,
+      "width": 64,
+      "height": 64,
+      "uv_width": 64,
+      "uv_height": 64,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "visible": true,
+      "internal": true,
+      "saved": true,
+      "uuid": "30b9f9ed-202d-4e8e-adef-ba6d690ee4ee",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADbElEQVR4nO3Xu8qlZhhA4e8O5g5Sp5kmJ5NMJkaEWPxNmslhck52jIiIiIiIiOROcxFTmyep/2aH/Y+ytVggC97ly9e9Ibm8t355eX99uHywfnX5cH11+WhNLhH3MfcJ9yn3gvuMe8l9zsXcF+s9zIakIAqiIAqxQqwQK8QKsUKsECvECrFCrBArxO5gNiQVUREVUYlVYpVYJVaJVWKVWCVWiVVilVgldgezIWmIhmiIRqwRa8QasUasEWvEGrFGrBFrxBqxO5gNSUd0REd0Yp1YJ9aJdWKdWCfWiXVinVgn1ondwWxIBmIgBmIQG8QGsUFsEBvEBrFBbBAbxAaxQewOZkMyERMxEZPYJDaJTWKT2CQ2iU1ik9gkNolNYncwG5KFWIiFWMQWsUVsEVvEFrFFbBFbxBaxRWwRu4PZkORETuRELpaL5WK5WC6Wi+ViuVj+cl3/emd99uzZf/z7fc3sQ26R3CK5Ra7871PNhqQkSqIkSrFSrBQrxUqxUqwUK8XKRx7gitmH0iKlRUqLXPnfp5oNSU3URE3UYrVYLVaL1WK1WC1Wi9WPPMAVsw+1RWqL1Ba58r9PNRuSlmiJlmjFWrFWrBVrxVqxVqwVax95gCtmH1qLtBZpLXLlf59qNiQ90RM90Yv1Yr1YL9aL9WK9WC/Wi/VivVgvdgezIRmJkRiJUWwUG8VGsVFsFBvFRrFRbBQbxUaxO5gNyUzMxEzMYrPYLDaLzWKz2Cw2i81is9gsNovdwWzYy1l6nsPnOXyew+c5fJ7D5zl8nsP7P4f3eNK+1XN4jyftWz2H93jSvtVzeI8n7XkOn+fweQ7//3M4+vn5+gIxUmQ4kgvRbwRipMhwJBeiPwjESJHhSC5EBYEYKTIcyYXoGwIxUmQ4kgvRawIxUmQ4kgvRjwRipMhwJBeiXwjESJHhSC5EvxOIkSLDkVyIcgIxUmQ4kgvRKwIxUmQ4kgvRtwRipMhwJBei7wnESJHhSC68efP3ekuin/wAMVJk2LO7/QP86geIkSLDnt3tH+DiB4iRIsOe3e0f4E8/QIwUGfbsbv8AX/sBYqTIsGd3+wf4zg8QI0WGPbvbP8APfoAYKTLs2YXh+bvrkTkfYOsFtuZ8gK0X2JrzAbZeYGvOB9h6ga05H2DrBbbmfICtF9iawz/AP5CX+9P0C8qJAAAAAElFTkSuQmCC"
+    }
+  ]
+}

@@ -249,6 +249,57 @@ public record AlienSpeciesGenome(
         return trophicRole == TrophicRole.MESOPREDATOR || trophicRole == TrophicRole.APEX_PREDATOR;
     }
 
+    public static AlienSpeciesGenome createScavengerApe(int speciesIndex, long seed) {
+        return new AlienSpeciesGenome(
+                speciesIndex,
+                seed,
+                "Simia scrutator",
+                "Scavenger Ape",
+                "Intelligent tool-using tribal biped resembling the Rain World scavengers. Barters with dimension pearls and crystals, wears forged skull masks, and wields sharp spears.",
+                TrophicRole.COMMENSAL,
+                BodyPlan.BIPED_STRIDER,
+                JawType.GRAZING_BEAK,
+                HeadAppendage.HORNS,
+                ArmType.GRASPING_CLAWS,
+                TailType.PLUME_DISPLAY,
+                DorsalFeature.SPINE_RIDGE,
+                SkinPattern.COUNTERSHADED,
+                Phylum.MAMMAL,
+                Demeanor.SMART,
+                TamingMethod.FOOD_OFFERING,
+                1.0f,   // overallScale
+                0.85f,  // torsoLength
+                0.82f,  // torsoWidth
+                1.05f,  // torsoHeight
+                0.75f,  // neckLength
+                0.90f,  // headWidth
+                0.95f,  // headHeight
+                0.90f,  // headLength
+                0.65f,  // snoutLength
+                2,      // eyeCount
+                2,      // legCount (true biped)
+                1.15f,  // legLength
+                0.85f,  // legThickness
+                1.30f,  // armLength (long arms)
+                0.85f,  // armThickness
+                0.35f,  // tailLength
+                0.70f,  // tailThickness
+                0x2A262E, // primaryBodyColor (charcoal)
+                0x483E38, // underbellyColor (ash brown)
+                0x221E24, // limbArmColor (dark limbs)
+                0xE2DAC8, // headAccentColor (bone mask / horns)
+                0xD8C8B4, // tailDorsalColor (spine quills)
+                0x00F0FF, // biolumEyeColor (cyan eyes)
+                0.85f,    // emissiveStrength
+                32.0f,    // maxHealth
+                0.32f,    // moveSpeed
+                6.0f,     // attackDamage
+                0,        // preferredBiomeIndex
+                -1,       // hostSpeciesIndex
+                false     // nocturnal
+        );
+    }
+
     /**
      * Aspect ratio across head width/height/length. Capped near <= 1.30f in BookCipher to avoid mixels.
      */

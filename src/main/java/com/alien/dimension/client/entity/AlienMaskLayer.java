@@ -34,7 +34,7 @@ public class AlienMaskLayer extends RenderLayer<AlienCreatureEntity, AlienCreatu
                        AlienCreatureEntity entity, float limbSwing, float limbSwingAmount,
                        float partialTick, float ageInTicks, float netHeadYaw, float netHeadPitch) {
         int maskType = entity.getMaskType();
-        if (maskType <= 0 || entity.isInvisible()) return;
+        if (maskType <= 0 || entity.isInvisible() || entity.isScavengerApe()) return;
 
         ResourceLocation maskTex = switch (maskType) {
             case 1 -> MASK_SHAMAN;

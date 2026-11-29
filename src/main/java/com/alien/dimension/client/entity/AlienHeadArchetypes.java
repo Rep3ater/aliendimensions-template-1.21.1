@@ -190,15 +190,15 @@ public final class AlienHeadArchetypes {
                 part("eye_l", -2.0f, -1.5f, -1.0f, 4, 3, 2, 0, 25, 0f, -1.5f, -4.0f, 0f, 0f, 0f, false)
         )),
         MAMMAL_APE_PRIMATE(64, 96, 32, 32, List.of(
-                part("head", -3.0f, -4.0f, -3.5f, 6, 6, 5, 0, 0, 0f, 0f, 0f, 0f, 0f, 0f, false),
-                part("brow", -3.5f, -1.0f, -2.0f, 7, 2, 2, 0, 11, 0f, -3.5f, -3.8f, 0.12f, 0f, 0f, false),
-                part("snout", -2.0f, -1.0f, -2.5f, 4, 3, 3, 0, 15, 0f, -1.2f, -4.8f, 0.05f, 0f, 0f, false),
-                part("jaw", -2.0f, 0.0f, -2.5f, 4, 2, 3, 14, 15, 0f, 0.4f, -4.5f, 0f, 0f, 0f, false),
-                part("ear_l", 0.0f, -1.5f, -1.0f, 1, 3, 2, 0, 21, 3.2f, -2.5f, -1.5f, 0f, 0f, 0.25f, false),
-                part("ear_r", -1.0f, -1.5f, -1.0f, 1, 3, 2, 6, 21, -3.2f, -2.5f, -1.5f, 0f, 0f, -0.25f, false),
-                part("crest", -2.0f, -3.0f, 0.0f, 4, 3, 0, 12, 21, 0f, -4.2f, -1.0f, -0.25f, 0f, 0f, true),
-                part("fang_l", -0.5f, 0.0f, -0.5f, 1, 2, 1, 20, 21, 1.4f, 0.2f, -5.2f, 0f, 0f, 0f, false),
-                part("fang_r", -0.5f, 0.0f, -0.5f, 1, 2, 1, 24, 21, -1.4f, 0.2f, -5.2f, 0f, 0f, 0f, false)
+                part("head", -3.0f, -4.5f, -3.0f, 6, 6, 6, 0, 0, 0f, 0f, 0f, 0f, 0f, 0f, false),
+                part("crest", -1.0f, -5.0f, -1.0f, 2, 5, 2, 24, 0, 0f, -4.5f, 0.0f, -0.20f, 0f, 0f, false),
+                part("fang_l", 0.0f, -4.0f, -0.5f, 1, 4, 1, 24, 7, 1.5f, -4.5f, -0.5f, -0.25f, 0f, 0.35f, false),
+                part("fang_r", -1.0f, -4.0f, -0.5f, 1, 4, 1, 28, 7, -1.5f, -4.5f, -0.5f, -0.25f, 0f, -0.35f, false),
+                part("snout", -2.0f, -1.5f, -3.0f, 4, 3, 3, 0, 12, 0f, 0.0f, -3.0f, 0f, 0f, 0f, false),
+                part("ear_l", 0.0f, -0.5f, -2.5f, 4, 1, 5, 14, 12, 3.0f, -2.0f, 0.0f, -0.25f, 0.40f, 0.35f, false),
+                part("jaw", -2.0f, 0.0f, -3.0f, 4, 1, 3, 0, 18, 0f, 0.5f, -3.0f, 0f, 0f, 0f, false),
+                part("ear_r", -4.0f, -0.5f, -2.5f, 4, 1, 5, 14, 18, -3.0f, -2.0f, 0.0f, -0.25f, -0.40f, -0.35f, false),
+                part("brow", -3.5f, -3.0f, -1.0f, 7, 6, 1, 0, 24, 0f, -1.5f, -3.2f, 0.05f, 0f, 0f, false)
         ));
 
         public final int tileX;
@@ -365,6 +365,11 @@ public final class AlienHeadArchetypes {
     }
 
     public static HeadArchetype selectArchetype(AlienSpeciesGenome genome) {
+        // The summon command uses a fresh random seed. Do not let the generic SMART-mammal
+        // branch turn half of those summons into the capuchin/gazelle archetype.
+        if ("Scavenger Ape".equals(genome.commonName())) {
+            return HeadArchetype.MAMMAL_APE_PRIMATE;
+        }
         return selectArchetype(genome.phylum(), genome.demeanor(), genome.trophicRole(), genome.genomeSeed());
     }
 

@@ -219,6 +219,11 @@ public class AlienCreatureEntity extends PathfinderMob {
         return FALLBACK_GENOME;
     }
 
+    /** True for the dedicated Rain World-inspired Scavenger species. */
+    public boolean isScavengerApe() {
+        return "Scavenger Ape".equals(getGenome().commonName());
+    }
+
     public BehaviorState getBehaviorState() {
         try {
             return BehaviorState.valueOf(this.entityData.get(DATA_BEHAVIOR_STATE));

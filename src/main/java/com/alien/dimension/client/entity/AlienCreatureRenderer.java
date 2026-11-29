@@ -18,6 +18,8 @@ import net.minecraft.util.Mth;
  * 256x128 DynamicTexture albedo + full-bright bioluminescent emissive overlay!
  */
 public class AlienCreatureRenderer extends MobRenderer<AlienCreatureEntity, AlienCreatureModel> {
+    private static final ResourceLocation SCAVENGER_TEXTURE = ResourceLocation.fromNamespaceAndPath(
+            Aliendimensions.MODID, "textures/entity/scavenger_ape.png");
 
     public AlienCreatureRenderer(EntityRendererProvider.Context context) {
         super(context, new AlienCreatureModel(context.bakeLayer(AlienCreatureModel.LAYER_LOCATION)), 0.55f);
@@ -27,6 +29,7 @@ public class AlienCreatureRenderer extends MobRenderer<AlienCreatureEntity, Alie
 
     @Override
     public ResourceLocation getTextureLocation(AlienCreatureEntity entity) {
+        if (entity.isScavengerApe()) return SCAVENGER_TEXTURE;
         return AlienCreatureTextureCache.getOrGenerate(entity.getGenome()).albedo();
     }
 
@@ -52,7 +55,7 @@ public class AlienCreatureRenderer extends MobRenderer<AlienCreatureEntity, Alie
         public void render(PoseStack poseStack, MultiBufferSource buffer, int packedLight,
                            AlienCreatureEntity entity, float limbSwing, float limbSwingAmount,
                            float partialTick, float ageInTicks, float netHeadYaw, float netHeadPitch) {
-            if (entity.isInvisible()) return;
+            if (entity.isInvisible() || entity.isScavengerApe()) return;
             ResourceLocation glowTex = AlienCreatureTextureCache.getOrGenerate(entity.getGenome()).emissive();
             VertexConsumer vc = buffer.getBuffer(RenderType.eyes(glowTex));
             this.getParentModel().renderToBuffer(poseStack, vc, 0xF000F0, OverlayTexture.NO_OVERLAY);

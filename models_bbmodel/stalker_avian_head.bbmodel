@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "format_version": "5.0",
+    "model_format": "modded_entity",
+    "box_uv": true
+  },
+  "name": "Stalker Avian Head",
+  "model_identifier": "stalker_avian_head",
+  "modded_entity_entity_class": "",
+  "modded_entity_version": "1.21.1",
+  "modded_entity_flip_y": true,
+  "visible_box": [
+    2,
+    2,
+    0
+  ],
+  "resolution": {
+    "width": 64,
+    "height": 64
+  },
+  "elements": [
+    {
+      "name": "skull",
+      "box_uv": true,
+      "render_order": "default",
+      "locked": false,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        -2.5,
+        14,
+        -3
+      ],
+      "to": [
+        2.5,
+        19,
+        3
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        16,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ],
+      "type": "cube",
+      "uuid": "85eacf20-cc93-453a-b47a-66db5cb39b6d"
+    },
+    {
+      "name": "scissor_beak_upper",
+      "box_uv": true,
+      "render_order": "default",
+      "locked": false,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        -1.5,
+        15,
+        -10
+      ],
+      "to": [
+        1.5,
+        18,
+        -3
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        16,
+        -3
+      ],
+      "uv_offset": [
+        0,
+        20
+      ],
+      "type": "cube",
+      "uuid": "8905ba9c-19e4-4d57-b784-ff73a0ce03ac",
+      "rotation": [
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "scissor_beak_lower",
+      "box_uv": true,
+      "render_order": "default",
+      "locked": false,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        -1,
+        13.5,
+        -9.5
+      ],
+      "to": [
+        1,
+        15.5,
+        -3
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        14,
+        -3
+      ],
+      "uv_offset": [
+        24,
+        20
+      ],
+      "type": "cube",
+      "uuid": "0976e998-7ea0-40d6-aba1-de2766a580d8",
+      "rotation": [
+        -3,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ocular_brow",
+      "box_uv": true,
+      "render_order": "default",
+      "locked": false,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        -2.8,
+        17.5,
+        -3.5
+      ],
+      "to": [
+        2.8,
+        19.5,
+        0.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        18,
+        -1.5
+      ],
+      "uv_offset": [
+        0,
+        40
+      ],
+      "type": "cube",
+      "uuid": "f58beab8-ef66-429a-aad4-166c1b05dff6"
+    },
+    {
+      "name": "quill_plume",
+      "box_uv": true,
+      "render_order": "default",
+      "locked": false,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        -1,
+        17,
+        2
+      ],
+      "to": [
+        1,
+        23,
+        6
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0,
+        18,
+        3
+      ],
+      "uv_offset": [
+        24,
+        40
+      ],
+      "type": "cube",
+      "uuid": "26d0bb67-91e4-44cb-87a7-7bf1e1a581c5",
+      "rotation": [
+        -35,
+        0,
+        0
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "head_stalker_avian",
+      "uuid": "714124fe-1e5b-4710-a0e5-8dca317095f2",
+      "export": true,
+      "isOpen": true,
+      "origin": [
+        0,
+        16,
+        0
+      ],
+      "children": [
+        "85eacf20-cc93-453a-b47a-66db5cb39b6d",
+        "8905ba9c-19e4-4d57-b784-ff73a0ce03ac",
+        "0976e998-7ea0-40d6-aba1-de2766a580d8",
+        "f58beab8-ef66-429a-aad4-166c1b05dff6",
+        "26d0bb67-91e4-44cb-87a7-7bf1e1a581c5"
+      ]
+    }
+  ],
+  "outliner": [
+    {
+      "name": "head_stalker_avian",
+      "uuid": "714124fe-1e5b-4710-a0e5-8dca317095f2",
+      "export": true,
+      "isOpen": true,
+      "origin": [
+        0,
+        16,
+        0
+      ],
+      "children": [
+        "85eacf20-cc93-453a-b47a-66db5cb39b6d",
+        "8905ba9c-19e4-4d57-b784-ff73a0ce03ac",
+        "0976e998-7ea0-40d6-aba1-de2766a580d8",
+        "f58beab8-ef66-429a-aad4-166c1b05dff6",
+        "26d0bb67-91e4-44cb-87a7-7bf1e1a581c5"
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "name": "stalker_avian_tex",
+      "path": "",
+      "folder": "entity",
+      "namespace": "aliendimensions",
+      "id": "0",
+      "group": "",
+      "scope": 0,
+      "width": 64,
+      "height": 64,
+      "uv_width": 64,
+      "uv_height": 64,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "visible": true,
+      "internal": true,
+      "saved": true,
+      "uuid": "dc2c18cb-c9c3-4166-9787-650b9b2bb334",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAACjElEQVR4nO3XS4ojRxQF0FhELUJQVBaRivyr2397c16OwWCwaIQQQgihmVficfh4ZExXgfGgqYqMwZlc3kTixiNf2LRP+bF9zk0bc2y3ObVdXlMWNsNzfhxiboZtjkOX0/CU15SFzS7mx902N7sux91TTrvnvKYsbNTgUTUa1YiqkVRjTZkn0KnEk0o8q0RUk21eU+YJWAqq0ahGVI2kGmvKPAFLQTUa1YiqkVRjTZknYCmoRqMaUTWSaqwp8wQsBdVoVCOqRlKNNWWegKWgGo1qRNVIqrGmzBOwFFSjUY2oGkk11pR5ApaCajSqEVUjqcaaMk/AUlCNRjWiaiTVeCn784/Nv7w2994yT8BSUI1GNaJqJNV4Kfv7Rz88PPzzB7wy994yT8BSUI1GNaJqJNV4KfusAa/Mvbcs/Ncz8vMn8HZO2noO13O4nsP1HK7ncD2H6zlcz+H/dQ7vP/2cP3HgyIkzF67cuFPqXNj/IuDAkRNnLly5cafUubD/VcCBIyfOXLhy406pc2H/m4ADR06cuXDlxp1S58L+dwEHjpw4c+HKjTulztUl+FaWUV2CdQnWJViXYF2CdQnWJViXYF2CdQnWJViXYF2CX3IJtt+nvCXR0TMwMjGzUOpcaH8QkOjoGRiZmFkodS60PwpIdPQMjEzMLJQ6F9qfBCQ6egZGJmYWSp0L7U5AoqNnYGRiZqHUudB+EJDo6BkYmZhZKHUutB8FJDp6BkYmZhZKnQvtVwISHT0DIxMzC6XOhfZrAYmOnoGRiZmFUudC+42AREfPwMjEzEKpc6H9VkCio2dgZGJmodS50H4nINHRMzAyMbNQ6ly9Bd7KN3m9BeotUG+BegvUW6DeAl9+7i/cIiPqSMMQagAAAABJRU5ErkJggg=="
+    }
+  ]
+}

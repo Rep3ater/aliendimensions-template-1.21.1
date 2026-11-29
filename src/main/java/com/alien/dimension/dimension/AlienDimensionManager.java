@@ -298,4 +298,66 @@ public final class AlienDimensionManager {
             }
         }
     }
+
+    public static boolean deleteDimension(MinecraftServer server, ResourceLocation dimId) {
+        AlienDimensionSavedData savedData = AlienDimensionSavedData.get(server);
+        AlienDimensionProfile profile = savedData.getProfile(dimId);
+        if (profile == null) {
+            for (AlienDimensionProfile p : savedData.getAllProfiles()) {
+                if (p.dimensionId().getPath().equalsIgnoreCase(dimId.getPath())
+                        || p.planetName().equalsIgnoreCase(dimId.getPath())) {
+                    profile = p;
+                    dimId = p.dimensionId();
+                    break;
+                }
+            }
+        }
+        if (profile == null) return false;
+
+        ResourceKey<Level> levelKey = ResourceKey.create(Registries.DIMENSION, dimId);
+        Map<ResourceKey<Level>, ServerLevel> levelMap = server.forgeGetWorldMap();
+        ServerLevel targetLevel = levelMap.get(levelKey);
+
+        // Safely evacuate any players in the deleted dimension back to Overworld
+        if (targetLevel != null) {
+            for (ServerPlayer player : new ArrayList<>(targetLevel.players())) {
+                DimensionTransition ret = createReturnTransition(server, player, dimId);
+                player.changeDimension(ret);
+                player.sendSystemMessage(Component.literal("The alien dimension you were in was erased from existence!")
+                        .withStyle(ChatFormatting.RED, ChatFormatting.BOLD));
+            }
+            try {
+                targetLevel.save(null, true, false);
+                targetLevel.close();
+            } catch (Exception e) {
+                Aliendimensions.LOGGER.warn("Failed to close ServerLevel for deleted dimension {}", dimId, e);
+            }
+            levelMap.remove(levelKey);
+            NeoForge.EVENT_BUS.post(new LevelEvent.Unload(targetLevel));
+        }
+
+        // Remove from persistent saved data
+        savedData.removeProfile(dimId);
+
+        // Delete world files from disk
+        try {
+            java.nio.file.Path dimPath = server.storageSource.getDimensionPath(levelKey);
+            if (java.nio.file.Files.exists(dimPath)) {
+                try (var stream = java.nio.file.Files.walk(dimPath)) {
+                    stream.sorted(java.util.Comparator.reverseOrder())
+                            .map(java.nio.file.Path::toFile)
+                            .forEach(java.io.File::delete);
+                }
+            }
+        } catch (Exception e) {
+            Aliendimensions.LOGGER.warn("Failed to wipe dimension files for {}", dimId, e);
+        }
+
+        server.markWorldsDirty();
+        // Broadcast removal sync to all connected players
+        for (ServerPlayer player : server.getPlayerList().getPlayers()) {
+            PacketDistributor.sendToPlayer(player, SyncAlienDimensionsPayload.ofProfiles(savedData.getAllProfiles()));
+        }
+        return true;
+    }
 }
